@@ -176,8 +176,47 @@ To Finish a feature some requirements have to be met:
 * The feature is tested and no bugs are found
 * The pull request is made
 
+***
 
+## Scene Pipeline:
 
+* Leads work on the main level scenes
+* Only the designated person will work on baked lighting in the level scenes
+* Other team members work in their own scenes
+
+### Scene Naming:
+* `Scene-<feature>`
+* `Scene-<Name of member>`
+
+for main scenes:
+* `Scene-Lvl-01`
+* `MainLevelScene`
+
+***
+
+## Build Pipeline:
+
+### Before a build:
+* Compile Errors have to be fixed
+* No missing assets 
+
+### Version Naming:
+* `0.0.1 First beta`
+* `0.0.2 Bug Fixed`
+* `0.1.0 Build Fixed`
+
+*** 
+
+## Performance Agreements:
+TBD
+
+***
+
+## Change Pipelines:
+If an assets gets changed:
+* Version Number gets increased
+* Update the changelog
+* Test the new build
 
 
 
