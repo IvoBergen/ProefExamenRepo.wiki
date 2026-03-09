@@ -11,7 +11,9 @@ Het doel van dit systeem is om het level levendiger en uitdagender te maken door
 
 ## Class Diagram
 
-![AI Class Diagram]()
+![AI Class Diagram](
+<img width="1597" height="1326" alt="AIClassDiagram" src="https://github.com/user-attachments/assets/df4dccef-efbd-496d-a0a9-81810bb98771" />
+)
 
 Het klassendiagram hierboven laat zien hoe de verschillende AI-scripts samenwerken om de bot te laten bewegen, springen en reageren op het level.
 
@@ -65,7 +67,9 @@ Taken:
 
 ## Visual Sheet – AI Bot System
 
-![AI Visual Sheet]()
+![AI Visual Sheet](
+<img width="1280" height="720" alt="Bot-MovementBWP-VWO-Visualsheet" src="https://github.com/user-attachments/assets/5e61783d-3b0f-43bb-9a7a-e8a67e5898bb" />
+)
 
 De visual sheet toont de gameplay flow van het AI-systeem.
 
