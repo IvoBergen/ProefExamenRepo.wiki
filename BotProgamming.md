@@ -68,8 +68,6 @@ Taken:
 ![AI Visual Sheet](https://raw.githubusercontent.com/IvoBergen/ProefExamenRepo/develop/ReadMEFiles/Bot-MovementBWP-VWO-Visualsheet.png)
 
 De visual sheet toont de gameplay flow van het AI-systeem.
-https://github.com/IvoBergen/ProefExamenRepo/blob/develop/ReadMEFiles/Bot-MovementBWP-VWO-Visualsheet.png
-De visual sheet toont de gameplay flow van het AI-systeem.
 
 ---
 
