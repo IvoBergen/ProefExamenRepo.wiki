@@ -28,4 +28,7 @@ Meer onderbouwen waarom iets wel of niet gaat lukken en waarom de oplossing wel 
 ### Sprint 1:
 ![Sprint retrospective](https://github.com/IvoBergen/PuppetRacers/blob/develop/ReadMEFiles/SprintOne.png)
 
+### Sprint 2:
+![Sprint retrospective two](https://github.com/IvoBergen/PuppetRacers/blob/develop/ReadMEFiles/SprintTwo.png)
+
 ## Sprint Refinement
