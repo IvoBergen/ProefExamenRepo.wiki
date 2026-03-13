@@ -1,6 +1,6 @@
 # GitFlow
 
-Deze pagina gaat over de gitflow.
+This page is about gitflow.
 
 ## Naming Coventions
 
