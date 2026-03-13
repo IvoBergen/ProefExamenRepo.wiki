@@ -1,6 +1,8 @@
 # AI Technical Design Document – Stumble Guys
 
 **Author:** Owen Stas  
+**Reviewed by:** Ivo Bergen
+
 **Date:** 06-03-2026  
 **Version:** 1.1  
 
