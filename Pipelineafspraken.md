@@ -14,12 +14,12 @@ All assets are in a set structure
   * Music
   * SFX
 * Scripts
- * Player
- * Systems
- * MovingCube
+  * Player
+  * Systems
+  * other features
 * Scenes
- * ArtScene
- * DevScene
+  * ArtScene
+  * DevScene
 
 ***
 ## Naming Conventions
@@ -77,7 +77,12 @@ All assets are in a set structure
 ***
 
 ## Texture Pipeline:
-TBD
+
+* Textures are made with a precreated smart materials
+* Artists make textures with: Substance 3D painter
+ * Unlit textures
+ * Only use base color for the materials
+* VFX are done with a shadergraph and VFX Graph
 
 ***
 
